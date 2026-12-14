@@ -1,0 +1,8 @@
+node_modules/
+.env
+.garuda_data/
+*.log
+.backups_archive/
+
+core/patrol_dashboard_local.js
+.garuda_data_b/

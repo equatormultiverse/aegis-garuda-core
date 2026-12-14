@@ -1,0 +1,6 @@
+{
+  "name": "aegis-garuda-core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "daemon.js"
+}
